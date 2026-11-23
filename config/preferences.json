@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-11-22T04:52:27",
-  "last_explore_prompt": "2026-11-16",
+  "last_run": "2026-11-23T05:32:42",
+  "last_explore_prompt": "2026-11-23",
   "liked_topics": [],
   "disliked_topics": [],
-  "seen_count": 2176,
+  "seen_count": 2198,
   "topic_distribution": {
     "Correlation": 1,
     "Head and neck squamous-cell carcinoma": 1,
@@ -23,7 +23,7 @@
     "Bonferroni correction": 1,
     "Analysis of variance": 1,
     "Confidence interval": 1,
-    "Artificial intelligence": 76,
+    "Artificial intelligence": 77,
     "Predictive modelling": 1,
     "Druggability": 1,
     "Candidate gene": 1,
@@ -210,7 +210,9 @@
     "Generalizability theory": 1,
     "Pipeline (software)": 1,
     "Recommender system": 1,
-    "Cognition": 1
+    "Cognition": 1,
+    "Variety (cybernetics)": 1,
+    "Criminal justice": 1
   },
   "keyword_history": [
     "single-cell RNA-seq",
