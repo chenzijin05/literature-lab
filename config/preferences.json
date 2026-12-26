@@ -1,13 +1,13 @@
 {
-  "last_run": "2026-12-25T04:28:59",
+  "last_run": "2026-12-26T04:26:55",
   "last_explore_prompt": "2026-12-21",
   "liked_topics": [],
   "disliked_topics": [],
-  "seen_count": 2902,
+  "seen_count": 2924,
   "topic_distribution": {
     "Correlation": 1,
     "Head and neck squamous-cell carcinoma": 1,
-    "Medicine": 34,
+    "Medicine": 35,
     "Biology": 6,
     "Fatty acid metabolism": 1,
     "Fatty acid": 1,
@@ -36,7 +36,7 @@
     "Drug": 2,
     "Drug development": 1,
     "Cirrhosis": 1,
-    "Biobank": 9,
+    "Biobank": 10,
     "Machine learning": 87,
     "Embedding": 1,
     "Classifier (UML)": 1,
@@ -270,7 +270,8 @@
     "Skin cancer": 1,
     "Animation": 1,
     "Applications of artificial intelligence": 1,
-    "Big data": 1
+    "Big data": 1,
+    "Hyperuricemia": 1
   },
   "keyword_history": [
     "single-cell RNA-seq",
