@@ -1,9 +1,9 @@
 {
-  "last_run": "2026-12-28T04:35:42",
+  "last_run": "2026-12-29T05:47:28",
   "last_explore_prompt": "2026-12-28",
   "liked_topics": [],
   "disliked_topics": [],
-  "seen_count": 2968,
+  "seen_count": 2990,
   "topic_distribution": {
     "Correlation": 1,
     "Head and neck squamous-cell carcinoma": 1,
@@ -280,7 +280,10 @@
     "Artificial neural network": 1,
     "Diabetic retinopathy": 1,
     "Certification": 1,
-    "Transparency (behavior)": 1
+    "Transparency (behavior)": 1,
+    "Normality": 1,
+    "Homogeneity (statistics)": 1,
+    "Standard deviation": 1
   },
   "keyword_history": [
     "single-cell RNA-seq",
